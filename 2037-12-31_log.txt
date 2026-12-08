@@ -1,0 +1,13 @@
+2037-12-31 12:17:10.965   3.5.8.4   I   2   LifeCycle   进程：com.jideos.jnotes.overseas.google onCreate
+2037-12-31 12:17:11.008   3.5.8.4   I   2   MMkvSPUtils   mmkv init
+2037-12-31 12:17:11.044   3.5.8.4   I   2   MMkvSPUtils   user_info:false
+2037-12-31 12:17:11.044   3.5.8.4   I   2   MMkvSPUtils   IS_FIRST_PRIVACY:true
+2037-12-31 12:17:11.044   3.5.8.4   I   2   MMkvSPUtils   userToken:false
+2037-12-31 12:17:12.560   3.5.8.4   I   2   PDF   pdf初始化成功version：9.0.0.1127
+2037-12-31 12:17:12.573   3.5.8.4   I   2   StorageUtils   getReflectRootInPath：kotlin.Unit
+2037-12-31 12:17:12.573   3.5.8.4   I   2   StorageUtils   反射获取失败，走遍历查询
+2037-12-31 12:17:12.581   3.5.8.4   I   2   StorageUtils   getExternalFilesDirs：/storage/emulated/0/Android/data/com.jideos.jnotes.overseas.google/files
+2037-12-31 12:17:12.801   3.5.8.4   I   647   DirtyStrokeHandler   Thread:647未导入完笔记处理完
+2037-12-31 12:17:12.802   3.5.8.4   I   649   DirtyStrokeHandler   Thread:649,脏笔记数量：0
+2037-12-31 12:17:12.802   3.5.8.4   I   649   DirtyStrokeHandler   Thread:649脏笔记处理完
+2037-12-31 12:17:32.870   3.5.8.4   I   2   LifeCycle   level=40, 该程序位于LRU缓存列表的头部位置，不太可能被清理掉的
